@@ -1,4 +1,4 @@
-import { ArenaAncestorCore, ArenaCore } from './arena';
+import { ArenaAncestorCore, ArenaCore } from './arena/index';
 import { ArenaNodeText } from './ArenaNode';
 import { NodeAttributes } from './NodeAttributes';
 

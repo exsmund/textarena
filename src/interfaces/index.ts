@@ -1,4 +1,4 @@
-export * from './arena';
+export * from './arena/index';
 export * from './node';
 export * from './Arena';
 export * from './ArenaAttribute';
